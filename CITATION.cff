@@ -6,8 +6,8 @@ authors:
     given-names: Arhan
     affiliation: Quantavane
     email: arhan@quantavane.com
-date-released: 2026-12-25
-version: "1.0"
+date-released: 2026-12-26
+version: "1.1"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-kerr-branches-stability"
 preferred-citation:

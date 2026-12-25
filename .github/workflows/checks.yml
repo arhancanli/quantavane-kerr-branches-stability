@@ -1,0 +1,30 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', 'paper/main.tex', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh requires exactly one RESULT line in the whole output, the line "RESULT ALL CHECKS PASSED",
+# and stops if the program ends with an error or if the word FAILED occurs.
+jobs:
+  programs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install NumPy
+        run: python3 -m pip install numpy
+      - name: kerr_thresholds.py, critical masses on Kerr, tests, controls with a wrong coefficient
+        run: ./run_and_check.sh python3 kerr_thresholds.py
+      - name: branch_direction.py, direction and thermodynamics of the branch, tests, a control with a wrong sign
+        run: ./run_and_check.sh python3 branch_direction.py
+      - name: branch_direction_second.py, the same by a second method, tests, a control with a wrong coefficient
+        run: ./run_and_check.sh python3 branch_direction_second.py

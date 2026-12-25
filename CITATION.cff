@@ -1,0 +1,93 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below. The free energy, the entropy and the stability of the second static family near its crossing with Schwarzschild were known in numbers from H. Lü, A. Perkins, C. N. Pope and K. S. Stelle, arXiv:1502.01028, K. Goldstein and J. J. Mashiyane, arXiv:1703.02803, and A. Held and J. Zhang, arXiv:2209.01867."
+title: "Stability and thermodynamics of black holes that branch off Kerr in quadratic gravity"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-25
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-kerr-branches-stability"
+preferred-citation:
+  type: article
+  title: "Stability and thermodynamics of black holes that branch off Kerr in quadratic gravity"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-kerr-branches-stability"
+references:
+  - type: article
+    title: "Black holes branching off Kerr in quadratic gravity"
+    authors:
+      - family-names: Canli
+        given-names: Arhan
+    year: 2026
+    url: "https://github.com/arhancanli/quantavane-black-holes-branching-off-kerr"
+  - type: article
+    title: "Black holes in higher-derivative gravity"
+    authors:
+      - family-names: "Lü"
+        given-names: Hong
+      - family-names: Perkins
+        given-names: Alun
+      - family-names: Pope
+        given-names: "C. N."
+      - family-names: Stelle
+        given-names: "K. S."
+    year: 2015
+    url: "https://arxiv.org/abs/1502.01028"
+  - type: article
+    title: "Ineffective higher derivative black hole hair"
+    authors:
+      - family-names: Goldstein
+        given-names: Kevin
+      - family-names: Mashiyane
+        given-names: "James Junior"
+    year: 2018
+    url: "https://arxiv.org/abs/1703.02803"
+  - type: article
+    title: "Instability of spherically symmetric black holes in quadratic gravity"
+    authors:
+      - family-names: Held
+        given-names: Aaron
+      - family-names: Zhang
+        given-names: Jun
+    year: 2023
+    url: "https://arxiv.org/abs/2209.01867"
+  - type: article
+    title: "Semiclassical instabilities of Kerr-AdS black holes"
+    authors:
+      - family-names: Monteiro
+        given-names: Ricardo
+      - family-names: Perry
+        given-names: "Malcolm J."
+      - family-names: Santos
+        given-names: "Jorge E."
+    year: 2010
+    url: "https://arxiv.org/abs/0905.2334"
+  - type: article
+    title: "Black hole superradiant instability for massive spin-2 fields"
+    authors:
+      - family-names: Dias
+        given-names: "Oscar J. C."
+      - family-names: Lingetti
+        given-names: Giuseppe
+      - family-names: Pani
+        given-names: Paolo
+      - family-names: Santos
+        given-names: "Jorge E."
+    year: 2023
+    url: "https://arxiv.org/abs/2304.01265"
+  - type: article
+    title: "Instability and backreaction of massive spin-2 fields around black holes"
+    authors:
+      - family-names: East
+        given-names: "William E."
+      - family-names: Siemonsen
+        given-names: Nils
+    year: 2023
+    url: "https://arxiv.org/abs/2309.05096"

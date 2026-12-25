@@ -1,6 +1,6 @@
 # Stability and thermodynamics of black holes that branch off Kerr in quadratic gravity
 
-**Arhan Canli** (Quantavane). Preprint, 25 December 2026, version 1.0: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, 26 December 2026, version 1.1: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
 
 ## The question
 Quadratic gravity, γR − αC² + βR², contains a massive spin-2 field of mass m besides the graviton. At a certain value of mM, the threshold, a second family of rotating black holes branches off the Kerr family ([first paper](https://github.com/arhancanli/quantavane-black-holes-branching-off-kerr)). Which of the two holes has more entropy, and which one is stable?
@@ -22,7 +22,8 @@ All statements about the second family, except number 5, are for holes close to 
 Parts of 1 and 2, and all of 4 and 5, use computer-assisted theorems of our earlier preprints. The paper says where. The Fredholm theory for modes that are smooth at the future horizon is written out with proof.
 
 ## What is not shown
-- Exactly one threshold for each spin; explicit bounds for "small" and "close".
+- Exactly one threshold for each spin. Added in version 1.1: this holds for |a|/M ≤ 1/2 (above 2/5 with computer assistance) and is false near extremal spin ([paper on the number of thresholds](https://github.com/arhancanli/quantavane-kerr-number-of-thresholds)). The results above on free energy and entropy belong to the curve of thresholds that begins at Schwarzschild, not to the further ones.
+- Explicit bounds for "small" and "close".
 - Exchange of stability at large spin.
 - Modes that are not axisymmetric, in particular superradiant ones.
 - What an unstable hole turns into.
